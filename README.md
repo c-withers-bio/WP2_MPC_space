@@ -1,3 +1,3 @@
-# WP2_MPC_space
-Repo pertaining to MPC creation around KG &lt;-> LLM interfacing / OTs MPC
-WIP / Learning space for use of fastMPC etc
+# WP2_MCP_space
+Repo pertaining to MCP creation around KG <-> LLM interfacing / OTs MCP
+WIP / Learning space for use of fastMCP etc

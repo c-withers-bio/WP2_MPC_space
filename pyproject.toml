@@ -1,0 +1,11 @@
+[project]
+name = "wp2-mcp-space"
+version = "0.1.0"
+description = "WIP space for using MCP linking knowledge graph <-> LLM"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp<3",
+    "numpy>=2.4.1",
+    "pandas>=3.0.0",
+]
